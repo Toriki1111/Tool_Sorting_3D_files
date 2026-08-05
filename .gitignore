@@ -1,0 +1,32 @@
+# Python & Virtual Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+# PyInstaller Build Outputs & Specs
+build/
+dist/
+*.manifest
+*.spec
+# Application Output & Temporary Folder
+processed_assets/
+_temp_extract/
+# IDE & Editor Settingss
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+# Operating System & Cache Files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
