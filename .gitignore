@@ -1,0 +1,48 @@
+# ==========================================
+# Python & Virtual Environment
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================================
+# PyInstaller Build Outputs & Specs
+# ==========================================
+# Thư mục chứa file build tạm và thành phẩm .exe
+build/
+dist/
+*.manifest
+*.spec
+
+# ==========================================
+# Application Output & Temporary Folder
+# ==========================================
+# Thư mục ứng dụng tự tạo ra trong quá trình chạy/test
+processed_assets/
+_temp_extract/
+
+# ==========================================
+# IDE & Editor Settings
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# ==========================================
+# Operating System & Cache Files
+# ==========================================
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
