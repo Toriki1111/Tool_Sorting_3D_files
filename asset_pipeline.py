@@ -9,7 +9,6 @@ from rich.console import Console
 from rich.table import Table
 
 console = Console()
-
 class AssetPipeline:
     def __init__(self, max_polygons: int = 10000000, max_file_size_mb: float = None):
         self.max_polygons = max_polygons

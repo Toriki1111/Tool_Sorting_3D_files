@@ -1,9 +1,7 @@
 # 🚀 3D Asset Ingestion & Validation Pipeline
 
 A lightweight, production-ready desktop GUI tool built with **PySide6** and **Python** designed for 3D Technical Artists and Developers. This tool automates the process of batch ingesting, validating, and organizing 3D assets (ZIPs, folders, or raw files) into clean, standardized directory structures without creating empty folder clutter.
-
 ---
-
 ## ✨ Key Features
 
 * **Smart Lazy Directory Creation**: Dynamically creates subfolders (e.g., `Models`, `Textures`) only when corresponding files exist, eliminating "folder pollution".
